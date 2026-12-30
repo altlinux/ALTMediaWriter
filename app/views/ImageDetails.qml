@@ -95,10 +95,11 @@ Item {
         ScrollBar.horizontal.policy: ScrollBar.AlwaysOff
         contentItem: Flickable {
             contentHeight: columnLayout.implicitHeight
+            topMargin: 18
+            bottomMargin: topMargin
 
             ColumnLayout {
                 id: columnLayout
-                y: 18
                 width: parent.width
                 spacing: 24
 
