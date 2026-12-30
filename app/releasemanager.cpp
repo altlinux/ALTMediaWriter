@@ -414,7 +414,9 @@ void ReleaseManager::onMD5SUMDownloaded() {
 
         if (download_failed) {
             qDebug() << "Failed to download md5sum:" << reply->errorString() << reply->error() << "Retrying in 10 seconds.";
-            QTimer::singleShot(10000, this, &ReleaseManager::downloadMetadata);
+            QTimer::singleShot(10000, this, [this, urls = replies.keys()] {
+                downloadMD5SUM(urls);
+            });
 
             delete md5sum_reply_group;
             md5sum_reply_group = nullptr;
