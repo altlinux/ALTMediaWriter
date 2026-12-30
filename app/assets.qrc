@@ -9,6 +9,7 @@
         <file alias="alt-workstation">assets/i/logo/alt-workstation.png</file>
         <file alias="alt-kworkstation">assets/i/logo/alt-kworkstation.png</file>
         <file alias="starterkits">assets/i/logo/starterkits.png</file>
+        <file alias="alt-orchestra">assets/i/logo/alt-orchestra.png</file>
     </qresource>
 
     <qresource>
