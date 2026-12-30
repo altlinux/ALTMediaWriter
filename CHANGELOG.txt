@@ -2,6 +2,19 @@ altmediawriter
 CHANGELOG
 
 -----------------------------------------------------------------------
+ VERSION 1.1.2
+-----------------------------------------------------------------------
+- Add ALT Orchestra and ALT Mobile to the image list.
+- Update product logos and use a folder icon for "Custom image".
+- Prevent duplicate entries in the image list when retrying failed
+  MD5SUM downloads.
+- Allow scrolling to the end of long product descriptions.
+- Move the scrollbar on the product details page to the right edge
+  of the window.
+- Make mouse wheel scrolling smoother on Wayland in both the image
+  list and product details.
+
+-----------------------------------------------------------------------
  VERSION 1.1.1
 -----------------------------------------------------------------------
 - WinDriveManager: Fix error message display (corrected encoding).
