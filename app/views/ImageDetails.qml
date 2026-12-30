@@ -84,7 +84,7 @@ Item {
         openPopovers = [];
     }
 
-    ScrollView {
+    SmoothScrollView {
         activeFocusOnTab: false
         focus: true
         anchors.fill: parent

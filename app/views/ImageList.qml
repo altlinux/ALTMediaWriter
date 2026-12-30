@@ -349,11 +349,11 @@ FocusScope {
         }
     }
 
-    ScrollView {
+    SmoothScrollView {
         id: scrollView
         anchors.fill: parent
 
-        ListView {
+        contentItem: ListView {
             id: listView
             clip: true
             focus: true
