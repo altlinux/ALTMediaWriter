@@ -87,11 +87,7 @@ Item {
     ScrollView {
         activeFocusOnTab: false
         focus: true
-        anchors {
-            fill: parent
-            leftMargin: mainWindow.margin
-            rightMargin: mainWindow.margin
-        }
+        anchors.fill: parent
         ScrollBar.horizontal.policy: ScrollBar.AlwaysOff
         contentItem: Flickable {
             contentHeight: columnLayout.implicitHeight
@@ -100,7 +96,12 @@ Item {
 
             ColumnLayout {
                 id: columnLayout
-                width: parent.width
+                anchors {
+                    left: parent.left
+                    right: parent.right
+                    leftMargin: mainWindow.margin
+                    rightMargin: mainWindow.margin
+                }
                 spacing: 24
 
                 RowLayout {
